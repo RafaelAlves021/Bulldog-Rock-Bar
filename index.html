@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Bulldog Rock Bar | Rock ao Vivo e Karaokê em Jacarepaguá</title>
+  <meta name="description" content="Conheça o Bulldog Rock Bar em Jacarepaguá, Rio de Janeiro. Shows ao vivo, karaokê, hambúrgueres, cerveja gelada e drinks. Confira a agenda e faça sua reserva.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Bulldog Rock Bar | O seu BAR de ROCK em Jacarepaguá!">
+  <meta property="og:description" content="Veja a agenda de shows, chame os amigos para o Loukokê e reserve sua mesa no Pechincha, Rio de Janeiro.">
+  <link rel="canonical" href="https://rafaelalves021.github.io/Bulldog-Rock-Bar/">
+  <meta property="og:url" content="https://rafaelalves021.github.io/Bulldog-Rock-Bar/">
+  <meta property="og:image" content="https://rafaelalves021.github.io/Bulldog-Rock-Bar/assets/images/capa.jpg">
+  <meta property="og:image:alt" content="Guitarrista em um palco com iluminação âmbar, imagem ilustrativa">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="preload" as="image" href="assets/images/show.webp" media="(min-width: 761px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/images/show-mobile.webp" media="(max-width: 760px)" fetchpriority="high">
+  <script>
+    if (location.protocol !== 'file:') {
+      for (const family of ['anton', 'barlow']) {
+        const font = document.createElement('link');
+        Object.assign(font, { rel: 'preload', href: 'assets/fonts/' + family + '.woff2', as: 'font', type: 'font/woff2', crossOrigin: 'anonymous' });
+        document.head.append(font);
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarOrPub",
+    "name": "Bulldog Rock Bar",
+    "slogan": "O seu BAR de ROCK em Jacarepaguá!",
+    "priceRange": "R$ 40 a R$ 140 por pessoa",
+    "address": {
+      "@type": "PostalAddress", "streetAddress": "Estrada do Pau-Ferro, 389, Pechincha",
+      "addressLocality": "Rio de Janeiro", "addressRegion": "RJ",
+      "postalCode": "22743-050", "addressCountry": "BR"
+    },
+    "sameAs": ["https://www.instagram.com/bulldogrockbar/", "https://linktr.ee/bulldogrockbar"],
+    "acceptsReservations": true
+  }
+  </script>
+  <script>
+    try {
+      if (!location.hash && !sessionStorage.getItem('bulldog:intro') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('ligando');
+        sessionStorage.setItem('bulldog:intro','1');
+      }
+      if (localStorage.getItem('bulldog:backstage') === '1') document.documentElement.classList.add('backstage');
+    } catch {}
+  </script>
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/swiper-bundle.min.js"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/eventos.js"></script>
+  <script defer src="js/horarios.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/agenda.js"></script>
+  <script defer src="js/animations.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <!-- Recorte vetorial do avatar original. -->
+      <path id="contorno" d="M389 794Q400 786 450 782L418 740Q380 678 414 626Q427 608 430 524Q441 357 550 358Q631 360 653 507L668 579Q669 608 697 601C727 594 764 619 789 616L855 601Q876 597 895 601Q907 602 911 577L940 461Q960 359 1030 357Q1144 358 1152 525L1155 606Q1198 685 1155 747L1187 751L1191 825Q1160 846 1166 875Q1175 911 1140 919L1117 923C1139 1036 1096 1126 1050 1160Q1082 1207 1039 1234C941 1307 900 1328 875 1249Q834 1254 795 1229Q746 1258 706 1249Q682 1338 588 1263L538 1220Q506 1198 523 1157Q435 1069 466 953Q423 956 425 913Q424 882 393 866Z"/>
+      <clipPath id="recorte"><use href="#contorno"/></clipPath>
+      <symbol id="mascot" viewBox="370 335 840 980">
+        <use href="#contorno" stroke="#f4eddf" stroke-width="25" stroke-linejoin="round"/>
+        <image href="assets/icons/bulldog.webp" width="1600" height="1600" clip-path="url(#recorte)"/>
+      </symbol>
+      <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" /> <path d="M13 5v2" /> <path d="M13 17v2" /> <path d="M13 11v2" /></symbol>
+      <symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v4" /> <path d="M16 2v4" /> <rect width="18" height="18" x="3" y="4" rx="2" /> <path d="M3 10h18" /> <path d="M8 14h.01" /> <path d="M12 14h.01" /> <path d="M16 14h.01" /> <path d="M8 18h.01" /> <path d="M12 18h.01" /> <path d="M16 18h.01" /></symbol>
+      <symbol id="i-clock-3" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <polyline points="12 6 12 12 16.5 12" /></symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></symbol>
+      <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol>
+      <symbol id="i-share-2" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" /> <circle cx="6" cy="12" r="3" /> <circle cx="18" cy="19" r="3" /> <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" /> <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /> <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol>
+      <symbol id="i-calendar-plus" viewBox="0 0 24 24"><path d="M8 2v4" /> <path d="M16 2v4" /> <path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8" /> <path d="M3 10h18" /> <path d="M16 19h6" /> <path d="M19 16v6" /></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></symbol>
+      <symbol id="i-mic-vocal" viewBox="0 0 24 24"><path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" /> <path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2-2.072-.356-2.775-3.369-1.5-4.5" /> <circle cx="16" cy="7" r="5" /></symbol>
+      <symbol id="i-music-2" viewBox="0 0 24 24"><circle cx="8" cy="18" r="4" /> <path d="M12 18V2l7 4" /></symbol>
+      <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="m18 14 4 4-4 4" /> <path d="m18 2 4 4-4 4" /> <path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22" /> <path d="M2 6h1.972a4 4 0 0 1 3.6 2.2" /> <path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45" /></symbol>
+      <symbol id="i-beer" viewBox="0 0 24 24"><path d="M17 11h1a3 3 0 0 1 0 6h-1" /> <path d="M9 12v6" /> <path d="M13 12v6" /> <path d="M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5Z" /> <path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8" /></symbol>
+      <symbol id="i-martini" viewBox="0 0 24 24"><path d="M8 22h8" /> <path d="M12 11v11" /> <path d="m19 3-7 8-7-8Z" /></symbol>
+      <symbol id="i-beef" viewBox="0 0 24 24"><circle cx="12.5" cy="8.5" r="2.5" /> <path d="M12.5 2a6.5 6.5 0 0 0-6.22 4.6c-1.1 3.13-.78 3.9-3.18 6.08A3 3 0 0 0 5 18c4 0 8.4-1.8 11.4-4.3A6.5 6.5 0 0 0 12.5 2Z" /> <path d="m18.5 6 2.19 4.5a6.48 6.48 0 0 1 .31 2 6.49 6.49 0 0 1-2.6 5.2C15.4 20.2 11 22 7 22a3 3 0 0 1-2.68-1.66L2.4 16.5" /></symbol>
+      <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /> <path d="M7 2v20" /> <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" /></symbol>
+      <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
+      <symbol id="i-navigation" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11" /></symbol>
+      <symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></symbol>
+      <symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /></symbol>
+      <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></symbol>
+      <symbol id="i-armchair" viewBox="0 0 24 24"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3" /> <path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z" /> <path d="M5 18v2" /> <path d="M19 18v2" /></symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div class="intro" aria-hidden="true"><svg class="dog" viewBox="0 0 840 980" aria-hidden="true"><use href="#mascot"/></svg><div class="vu"><i></i><b></b></div></div>
+  <div class="progress" aria-hidden="true"></div>
+  <header id="topo">
+    <div class="wrap head-inner">
+      <a class="brand" href="#inicio" aria-label="Bulldog Rock Bar, início">
+        <svg class="dog" viewBox="0 0 840 980" aria-hidden="true"><use href="#mascot"/></svg><span>BULLDOG<small>ROCK BAR</small></span>
+      </a>
+      <nav id="navegacao" aria-label="Principal">
+        <a href="#inicio">Início</a>
+        <a href="#bulldog">O Bulldog</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#karaoke">Karaokê</a>
+        <a href="#aniversarios">Aniversários</a>
+        <a href="#localizacao">Localização</a>
+        <a class="btn ticket nav-book" href="#aniversarios"><svg class="icon" aria-hidden="true"><use href="#i-ticket"/></svg> Reservar mesa</a>
+      </nav>
+      <a href="#aniversarios" class="btn ticket header-ticket"><svg class="icon" aria-hidden="true"><use href="#i-ticket"/></svg> Reservar mesa</a>
+      <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="navegacao"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section id="inicio" class="hero" aria-labelledby="manchete">
+      <div class="stage">
+        <picture class="hero-art">
+          <source media="(max-width:760px)" srcset="assets/images/show-mobile.webp">
+          <img width="1672" height="941" src="assets/images/show.webp" alt="Guitarrista sob luzes alaranjadas diante do público, cena ilustrativa" fetchpriority="high">
+        </picture>
+        <div class="spot" aria-hidden="true"></div>
+        <div class="wrap stage-layout">
+          <div class="hero-copy">
+            <p class="eyebrow place"><i></i> Pechincha <b>•</b> Jacarepaguá <b>•</b> RJ</p>
+            <h1 id="manchete">
+              <span class="headline ink">O <em>ROCK</em><svg class="rays" viewBox="0 0 80 92" aria-hidden="true"><path d="M6 52 22 4 35 0 31 14 33 12 12 51 10 46Z M20 62 54 22 74 13 68 23 72 22 22 65Z M28 76 71 61 80 68 64 69 69 71 28 81Z"/></svg></span>
+              <span class="headline ink">TEM CASA.</span>
+            </h1>
+            <p class="summary">Bandas ao vivo, cerveja gelada, drinks e noites que terminam com a <span class="nowrap">voz rouca.</span> Bem-vindo ao <strong>Bulldog Rock Bar.</strong></p>
+            <div class="actions">
+              <a href="#agenda" class="btn"><svg class="icon" aria-hidden="true"><use href="#i-calendar-days"/></svg> Ver agenda de shows</a>
+              <a href="#aniversarios" class="btn outline"><svg class="icon" aria-hidden="true"><use href="#i-ticket"/></svg> Reservar uma mesa</a>
+            </div>
+          </div>
+          <svg class="stamp ink" viewBox="0 0 160 160" aria-hidden="true">
+            <defs>
+              <path id="up" d="M20 80A60 60 0 0 1 140 80"/>
+              <path id="down" d="M9 80A71 71 0 0 0 151 80"/>
+            </defs>
+            <circle cx="80" cy="80" r="77" stroke-width="2.5"/><circle cx="80" cy="80" r="53" stroke-width="1.5"/>
+            <text><textPath href="#up" startOffset="50%">BULLDOG ROCK BAR</textPath></text>
+            <text><textPath href="#down" startOffset="50%">RIO DE JANEIRO</textPath></text>
+            <path class="star-pair" d="m15 81 2.3 5.5 6 .4-4.6 4 1.5 6-5.2-3.3L10 97l1.5-6-4.8-4 6-.4zM145 81l2.3 5.5 6 .4-4.6 4 1.5 6-5.2-3.3-5 3.4 1.5-6-4.8-4 6-.4z"/>
+            <use href="#mascot" x="45" y="38" width="70" height="82"/>
+          </svg>
+          <div class="stage-controls">
+            <a href="#localizacao" class="live-status"><svg class="icon" aria-hidden="true"><use href="#i-clock-3"/></svg><span data-status>Horários da casa</span></a>
+            <a class="scroll-cue" href="#agenda" aria-label="Rolar até a agenda"><svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+            <button id="backstage" type="button" role="switch" aria-checked="false" aria-label="Modo Backstage"><span class="amp-switch"></span> Backstage</button>
+          </div>
+        </div>
+      </div>
+      <div class="bill ripped">
+        <div class="wrap" id="proximo"></div>
+      </div>
+    </section>
+    <div class="tape-zone" aria-hidden="true"><div class="tape"><div>Rock ao vivo ★ Cerveja gelada ★ Bulldog Rock Bar ★ Karaokê ★ Burgers ★ Drinks ★ Jacarepaguá ★&nbsp;</div></div></div>
+    <section id="agenda" class="section wrap" aria-labelledby="agenda-titulo">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-calendar-days"/></svg> Agenda de shows</p>
+          <h2 id="agenda-titulo" class="ink">Quem sobe<br><em>no palco?</em></h2>
+          <p class="lead">Escolha sua noite. Aumente o volume.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar programação">
+          <button data-filter="todos" aria-pressed="true">Todos</button>
+          <button data-filter="shows" aria-pressed="false">Shows</button>
+          <button data-filter="karaoke" aria-pressed="false">Karaokê</button>
+        </div>
+      </div>
+      <div id="lista" class="shows" aria-live="polite"></div>
+      <p class="note">Programação de prévia e fotos ilustrativas. Confirme as atrações e os horários nos <a data-url="central">canais oficiais</a>.</p>
+    </section>
+    <section id="bulldog" class="section ripped surface" aria-labelledby="casa-titulo">
+      <div class="wrap split about">
+        <div class="photos">
+          <span class="vinyl" aria-hidden="true"></span>
+          <figure><img loading="lazy" src="assets/images/bar.webp" alt="Interior de bar com iluminação quente"></figure>
+          <figure><img loading="lazy" src="assets/images/publico.webp" alt="Público perto do palco"><figcaption>Rock ao vivo ★ RJ</figcaption></figure>
+          <div class="pick-sticker"><svg class="dog" viewBox="0 0 840 980" aria-hidden="true"><use href="#mascot"/></svg></div>
+        </div>
+        <div class="story">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg> O Bulldog</p>
+          <h2 id="casa-titulo" class="ink">Jacarepaguá<br>tem uma casa<br><em>de rock.</em></h2>
+          <p>Tem lugar que você conhece. E tem lugar que vira parte da sua história.</p>
+          <p>No Bulldog Rock Bar, a guitarra divide espaço com o brinde, o palco aproxima quem ama música e cada noite ganha uma trilha sonora diferente.</p>
+          <p>É o ponto de encontro de quem gosta de rock, comida boa, cerveja gelada e gente que sabe curtir.</p>
+          <div class="stats">
+            <div><b><span data-num="seguidoresMil"></span> mil</b>seguidores no Instagram</div>
+            <div><b data-num="avaliacoes"></b>avaliações no Google</div>
+            <div><b data-num="noites"></b>noites por semana</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="cardapio" aria-labelledby="menu-titulo" class="section wrap split food">
+      <div>
+        <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-utensils"/></svg> Cardápio</p>
+        <h2 id="menu-titulo" class="ink">Rock também<br><em>dá fome.</em></h2>
+        <p class="lead">Do primeiro gole à última mordida.</p>
+        <div id="categorias" role="group" aria-label="Categorias do cardápio"></div>
+        <a data-url="cardapio" class="btn">Conhecer o cardápio <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </div>
+      <div class="menu-cover">
+        <div id="album" class="swiper" aria-label="Fotos ilustrativas do cardápio"><div class="swiper-wrapper"></div></div>
+        <div class="album-caption" aria-live="polite"><h3></h3><p></p><small>Imagem ilustrativa</small></div>
+      </div>
+    </section>
+    <section id="karaoke" class="section karaoke ripped" aria-labelledby="karaoke-titulo">
+      <img src="assets/images/microfone.webp" alt="Microfone vintage no palco" loading="lazy">
+      <div class="wrap">
+        <div class="sing">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-mic-vocal"/></svg> Loukokê &nbsp; / &nbsp; O karaokê do Bulldog</p>
+          <h2 id="karaoke-titulo">Domingo,<br><em>o palco é seu.</em></h2>
+          <p>Chegou a sua vez de assumir o microfone. Chame os amigos, escolha aquele clássico e solte a voz no Bulldog.</p>
+          <div class="jukebox">
+            <div id="wave" aria-hidden="true"></div>
+            <button id="sortear" class="link-arrow"><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg> Qual é o seu hino?</button>
+            <output id="musica" aria-live="polite"></output>
+          </div>
+          <small>Sugestões sujeitas à disponibilidade no repertório do karaokê.</small>
+          <a class="btn" data-url="central">Quero soltar a voz <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section id="aniversarios" class="section wrap split booking" aria-labelledby="reserva-titulo">
+      <div class="party">
+        <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-ticket"/></svg> Aniversários e reservas</p>
+        <h2 id="reserva-titulo" class="ink">Seu aniversário<br><em>merece um show.</em></h2>
+        <p>Reúna a galera, escolha sua noite e comemore ao som de muito rock. Deixe a trilha sonora com a gente.</p>
+        <img width="700" height="340" loading="lazy" src="assets/images/brinde.webp" alt="Amigos brindando em uma comemoração">
+      </div>
+      <form id="reserva" novalidate>
+        <h3>Reserve sua mesa</h3>
+        <label>Nome<input name="nome" autocomplete="name" placeholder="Seu nome" maxlength="80" required></label>
+        <div class="form-row">
+          <label>Data desejada<input type="date" name="data" required></label>
+          <label>Pessoas<input type="number" name="pessoas" inputmode="numeric" placeholder="Quantas?" min="1" step="1" required></label>
+        </div>
+        <label>Tipo de comemoração<select name="tipo" required>
+          <option value="">Selecione uma opção</option>
+          <option>Aniversário</option><option>Encontro entre amigos</option><option>Confraternização</option><option>Reserva de mesa</option><option>Comemoração especial</option>
+        </select></label>
+        <label>Observações <span>(opcional)</span><textarea name="obs" rows="2" placeholder="Algo que a equipe precisa saber?" maxlength="500"></textarea></label>
+        <p id="aviso" role="alert"></p>
+        <button class="btn" type="submit">Solicitar reserva <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        <small>Prepare sua mensagem e consulte a disponibilidade com a equipe. A reserva depende de confirmação da casa.</small>
+      </form>
+    </section>
+    <section id="galeria" class="section ripped surface" aria-labelledby="galeria-titulo">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="galeria-titulo" class="ink">Isso é<br><em>Bulldog.</em></h2>
+          <div class="social">
+            <b>@bulldogrockbar</b>
+            <span><span data-num="seguidoresMil"></span> mil seguidores</span>
+            <a data-url="instagram" class="link-arrow"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg> Acompanhar no Instagram <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+        </div>
+        <div id="mural"></div>
+        <p class="note">Imagens ilustrativas da prévia. Veja fotos e vídeos da casa no Instagram.</p>
+      </div>
+    </section>
+    <section class="section wrap split reviews" aria-labelledby="reviews-titulo">
+      <div>
+        <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg> <span><span data-num="avaliacoes"></span> avaliações no Google</span></p>
+        <h2 id="reviews-titulo" class="ink">Quem vem,<br><em>conta.</em></h2>
+        <a data-url="avaliacoes" class="link-arrow">Ver todas as avaliações <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </div>
+      <div id="depoimentos"></div>
+    </section>
+    <section id="localizacao" aria-labelledby="local-titulo" class="section ripped surface">
+      <div class="wrap split location">
+        <div>
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg> Localização e horários</p>
+          <h2 id="local-titulo" class="ink">O caminho<br><em>do rock.</em></h2>
+          <address><b>Bulldog Rock Bar</b><br>Estrada do Pau-Ferro, 389<br>Pechincha — Jacarepaguá<br>Rio de Janeiro — RJ, 22743-050</address>
+          <div class="actions">
+            <a class="btn" data-url="maps"><svg class="icon" aria-hidden="true"><use href="#i-navigation"/></svg> Como chegar</a>
+            <a class="btn outline" data-url="waze">Abrir no Waze <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+          <a href="#aniversarios" class="link-arrow">Fazer reserva <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+        </div>
+        <div>
+          <div id="mapa">
+            <iframe title="Bulldog Rock Bar no Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <a data-url="maps">Ver no Google Maps <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+          <p class="live-status"><svg class="icon" aria-hidden="true"><use href="#i-clock-3"/></svg><span data-status></span></p>
+          <table aria-label="Funcionamento no horário do Rio de Janeiro"><tbody id="horarios"></tbody></table>
+          <small>Os horários podem mudar em eventos especiais.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="sign"><svg class="dog" viewBox="0 0 840 980" aria-hidden="true"><use href="#mascot"/></svg><span>Bulldog Rock Bar</span></div>
+    <div class="footer-main">
+      <div><b>O seu BAR de ROCK em Jacarepaguá!</b><p>Estrada do Pau-Ferro, 389<br>Pechincha, Rio de Janeiro — RJ</p><p id="resumo-horarios"></p></div>
+      <nav aria-label="Links rápidos">
+        <a href="#inicio">Início</a>
+        <a href="#bulldog">O Bulldog</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#karaoke">Karaokê</a>
+        <a href="#aniversarios">Aniversários</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+      <div class="contact">
+        <a data-url="instagram">Instagram <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        <a data-url="central">Central de reservas <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        <a data-url="central">Ingressos <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </div>
+      <a href="#inicio" class="return" aria-label="Voltar ao topo"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+    <div class="credits">
+      <span>© <span id="ano"></span> Bulldog Rock Bar</span>
+      <strong>Long live rock 'n' roll.</strong>
+      <a href="https://github.com/RafaelAlves021" target="_blank" rel="noopener noreferrer">Desenvolvido por Rafael Alves</a>
+    </div>
+    <small>Prévia comercial com imagens ilustrativas. Consulte a casa para confirmar a programação.</small>
+  </footer>
+  <nav class="mobile-bar" aria-label="Acesso rápido">
+    <a href="#agenda"><svg class="icon" aria-hidden="true"><use href="#i-calendar-days"/></svg> Agenda</a>
+    <a href="#aniversarios"><svg class="icon" aria-hidden="true"><use href="#i-ticket"/></svg> Reservar</a>
+    <a data-url="maps"><svg class="icon" aria-hidden="true"><use href="#i-navigation"/></svg> Como chegar</a>
+  </nav>
+  <dialog id="evento" aria-labelledby="evento-titulo">
+    <button class="close" aria-label="Fechar evento"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="event-content"></div>
+  </dialog>
+  <dialog id="pedido" aria-labelledby="pedido-titulo">
+    <button class="close" aria-label="Fechar mensagem"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h3 id="pedido-titulo">Sua solicitação</h3>
+    <p>Confira a mensagem. Para consultar a disponibilidade, envie o texto pelo WhatsApp da casa.</p>
+    <textarea readonly rows="8" aria-label="Mensagem para a equipe"></textarea>
+    <div class="actions">
+      <button class="btn outline" id="copiar"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> Copiar mensagem</button>
+      <a class="btn" id="enviar" target="_blank" rel="noopener noreferrer"></a>
+    </div>
+    <small role="status"></small>
+  </dialog>
+  <dialog id="lightbox" aria-label="Galeria de imagens ilustrativas">
+    <button class="close" aria-label="Fechar galeria"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="swiper"><div class="swiper-wrapper"></div></div>
+    <div class="gallery-nav">
+      <button aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+      <span aria-live="polite"></span>
+      <button aria-label="Próxima foto"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+    </div>
+  </dialog>
+  <div id="palheta" aria-hidden="true"></div>
+</body>
+</html>
